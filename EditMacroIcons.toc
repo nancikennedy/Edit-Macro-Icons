@@ -1,0 +1,7 @@
+## Interface: 80000, 120000, 120001, 120005, 120100, 120105
+## Title: Edit Macro Icons
+## Notes: Provides a basic slash command to edit macro, equipment set, and guild bank tab icons
+## Author: Karaste, ShaunDreclin
+## Version: 1.0
+
+EditMacroIcons.lua
